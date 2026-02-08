@@ -217,7 +217,7 @@
   <country name="Sweden" alpha-2="SE" country-code="752"/>
   <country name="Switzerland" alpha-2="CH" country-code="756"/>
   <country name="Syrian Arab Republic" alpha-2="SY" country-code="760"/>
-  <country name="Taiwan, Province of China" alpha-2="TW" country-code="158"/>
+  <country name="Taiwan" alpha-2="TW" country-code="158"/>
   <country name="Tajikistan" alpha-2="TJ" country-code="762"/>
   <country name="Tanzania, United Republic of" alpha-2="TZ" country-code="834"/>
   <country name="Thailand" alpha-2="TH" country-code="764"/>
